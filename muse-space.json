@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "自由职业客户台",
+  "version": "1.0.0",
+  "category": "办公",
+  "tags": [
+    "自由职业",
+    "客户管理",
+    "报价发票"
+  ],
+  "summary": "客户项目报价发票一处管，先交什么先催谁",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

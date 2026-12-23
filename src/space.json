@@ -1,0 +1,8 @@
+{
+  "description": "自由职业项目截止发票报价单客户管理",
+  "entry": "client/dist/index.html",
+  "name": "自由职业客户台",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "freelancer-desk"
+}
